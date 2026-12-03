@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-03T07:15:14.305Z",
+  "savedAt": "2026-12-03T07:15:24.961Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -2861,8 +2861,7 @@
         {
           "nom": "RUSTINE",
           "numero": "",
-          "travail": "3868",
-          "naissance": "27/01/2020"
+          "travail": "3868"
         }
       ],
       "date": "2026-08-23",
@@ -2873,7 +2872,7 @@
           "medicament": "Tolfine IM",
           "posologie": "",
           "quantite": "",
-          "voieAdmin": "",
+          "voieAdmin": "Injectable IM",
           "dateDebut": "",
           "momentDebut": "matin",
           "dateFin": "",
@@ -2888,8 +2887,9 @@
         }
       ],
       "id": 1787591519462.7927,
-      "updatedAt": "2026-08-24T17:11:59.461Z",
-      "photoOrdonnance": ""
+      "updatedAt": "2026-12-03T07:15:21.620Z",
+      "photoOrdonnance": "",
+      "deleted": false
     },
     {
       "nomVache": "RUSTINE",
