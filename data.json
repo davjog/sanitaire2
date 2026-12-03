@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-03T07:15:24.961Z",
+  "savedAt": "2026-12-03T07:15:37.614Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -2834,7 +2834,7 @@
           "medicament": "Ketodolor ",
           "posologie": "1j",
           "quantite": "20ml",
-          "voieAdmin": "",
+          "voieAdmin": "Injectable IM",
           "dateDebut": "2026-08-22",
           "momentDebut": "soir",
           "dateFin": "2026-08-24",
@@ -2849,7 +2849,7 @@
         }
       ],
       "id": 1787501989125.9863,
-      "updatedAt": "2026-08-23T16:21:44.323Z",
+      "updatedAt": "2026-12-03T07:15:34.292Z",
       "deleted": false,
       "photoOrdonnance": ""
     },
