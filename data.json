@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-03T07:15:37.614Z",
+  "savedAt": "2026-12-03T07:15:56.956Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -2785,8 +2785,7 @@
         {
           "nom": "NEMO",
           "numero": "",
-          "travail": "7493",
-          "naissance": "15/06/2017"
+          "travail": "7493"
         }
       ],
       "date": "2026-08-21",
@@ -2797,7 +2796,7 @@
           "medicament": "Tolfine IM",
           "posologie": "27",
           "quantite": "27ml",
-          "voieAdmin": "",
+          "voieAdmin": "Injectable IM",
           "dateDebut": "2026-08-21",
           "momentDebut": "soir",
           "dateFin": "",
@@ -2812,8 +2811,9 @@
         }
       ],
       "id": 1787339301850.4993,
-      "updatedAt": "2026-08-21T19:08:21.850Z",
-      "photoOrdonnance": ""
+      "updatedAt": "2026-12-03T07:15:53.596Z",
+      "photoOrdonnance": "",
+      "deleted": false
     },
     {
       "nomVache": "TARTINE",
