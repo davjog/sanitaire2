@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-03T07:14:52.125Z",
+  "savedAt": "2026-12-03T07:15:14.305Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -2910,7 +2910,7 @@
           "medicament": "Tenaline ",
           "posologie": "1 ",
           "quantite": "60ml",
-          "voieAdmin": "",
+          "voieAdmin": "Injectable IM",
           "dateDebut": "2026-08-24",
           "momentDebut": "soir",
           "dateFin": "",
@@ -2925,7 +2925,7 @@
         }
       ],
       "id": 1787591589653.8054,
-      "updatedAt": "2026-08-24T17:13:42.974Z",
+      "updatedAt": "2026-12-03T07:15:10.812Z",
       "deleted": false,
       "photoOrdonnance": ""
     },
