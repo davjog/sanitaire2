@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-03T07:21:39.409Z",
+  "savedAt": "2026-12-03T07:22:47.445Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -20429,6 +20429,3658 @@
       "groupId": 1785659733516.8362,
       "updatedAt": "2026-12-03T07:14:48.660Z",
       "date": "2026-08-02",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "JALISCA",
+      "numeroVache": "",
+      "travailVache": "4689",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.7556,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "JIVA",
+      "numeroVache": "",
+      "travailVache": "0820",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.352,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.8154,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LUCIOLE",
+      "numeroVache": "",
+      "travailVache": "4698",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.8503,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "MOUSSELINE",
+      "numeroVache": "",
+      "travailVache": "6868",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.295,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "NEMO",
+      "numeroVache": "",
+      "travailVache": "7493",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.562,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "NESQUICK",
+      "numeroVache": "",
+      "travailVache": "3418",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.1677,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "NOISETTE",
+      "numeroVache": "",
+      "travailVache": "8780",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.025,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "OLAF",
+      "numeroVache": "",
+      "travailVache": "5584",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.4465,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "OLGA",
+      "numeroVache": "",
+      "travailVache": "4776",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.381,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "OUVRIERE",
+      "numeroVache": "",
+      "travailVache": "5582",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.0735,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "PUCE",
+      "numeroVache": "",
+      "travailVache": "3865",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.2085,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "RACLETTE",
+      "numeroVache": "",
+      "travailVache": "3883",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.3057,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "RUSTINE",
+      "numeroVache": "",
+      "travailVache": "3868",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.493,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "SHIPIE",
+      "numeroVache": "",
+      "travailVache": "2783",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.5527,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "SIDONIE",
+      "numeroVache": "",
+      "travailVache": "3705",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.0017,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TAGADA",
+      "numeroVache": "",
+      "travailVache": "2806",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.3435,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.3699,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTINE",
+      "numeroVache": "",
+      "travailVache": "2792",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.7249,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "THALIA",
+      "numeroVache": "",
+      "travailVache": "2802",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.398,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TOUPIE",
+      "numeroVache": "",
+      "travailVache": "1093",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.5166,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "VALJEAN",
+      "numeroVache": "",
+      "travailVache": "9860",
+      "selectedVaches": [
+        {
+          "nom": "JALISCA",
+          "numero": "",
+          "travail": "4689",
+          "naissance": "02/11/2014"
+        },
+        {
+          "nom": "JIVA",
+          "numero": "",
+          "travail": "0820",
+          "naissance": "17/04/2014"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325",
+          "naissance": "18/12/2015"
+        },
+        {
+          "nom": "LUCIOLE",
+          "numero": "",
+          "travail": "4698",
+          "naissance": "21/04/2015"
+        },
+        {
+          "nom": "MOUSSELINE",
+          "numero": "",
+          "travail": "6868",
+          "naissance": "08/09/2016"
+        },
+        {
+          "nom": "NEMO",
+          "numero": "",
+          "travail": "7493",
+          "naissance": "15/06/2017"
+        },
+        {
+          "nom": "NESQUICK",
+          "numero": "",
+          "travail": "3418",
+          "naissance": "18/02/2017"
+        },
+        {
+          "nom": "NOISETTE",
+          "numero": "",
+          "travail": "8780",
+          "naissance": "09/11/2017"
+        },
+        {
+          "nom": "OLAF",
+          "numero": "",
+          "travail": "5584",
+          "naissance": "31/12/2018"
+        },
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        },
+        {
+          "nom": "OUVRIERE",
+          "numero": "",
+          "travail": "5582",
+          "naissance": "13/12/2018"
+        },
+        {
+          "nom": "PUCE",
+          "numero": "",
+          "travail": "3865",
+          "naissance": "31/12/2019"
+        },
+        {
+          "nom": "RACLETTE",
+          "numero": "",
+          "travail": "3883",
+          "naissance": "20/11/2020"
+        },
+        {
+          "nom": "RUSTINE",
+          "numero": "",
+          "travail": "3868",
+          "naissance": "27/01/2020"
+        },
+        {
+          "nom": "SHIPIE",
+          "numero": "",
+          "travail": "2783",
+          "naissance": "09/12/2021"
+        },
+        {
+          "nom": "SIDONIE",
+          "numero": "",
+          "travail": "3705",
+          "naissance": "30/11/2021"
+        },
+        {
+          "nom": "TAGADA",
+          "numero": "",
+          "travail": "2806",
+          "naissance": "17/12/2022"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192",
+          "naissance": "20/12/2022"
+        },
+        {
+          "nom": "TARTINE",
+          "numero": "",
+          "travail": "2792",
+          "naissance": "18/03/2022"
+        },
+        {
+          "nom": "THALIA",
+          "numero": "",
+          "travail": "2802",
+          "naissance": "21/11/2022"
+        },
+        {
+          "nom": "TOUPIE",
+          "numero": "",
+          "travail": "1093",
+          "naissance": "03/06/2022"
+        },
+        {
+          "nom": "VALJEAN",
+          "numero": "",
+          "travail": "9860",
+          "naissance": "01/10/2024"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282563756.9573,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:22:43.756Z",
+      "date": "2026-06-29",
       "photoOrdonnance": ""
     },
     {
