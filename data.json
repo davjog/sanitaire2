@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-03T07:20:56.281Z",
+  "savedAt": "2026-12-03T07:21:39.409Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -20429,6 +20429,1830 @@
       "groupId": 1785659733516.8362,
       "updatedAt": "2026-12-03T07:14:48.660Z",
       "date": "2026-08-02",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.2952,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.0715,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.569,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.6548,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.0498,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.7334,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.593,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.0073,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.9482,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.3477,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.1162,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.8645,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.587,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.2324,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "TARTIFLETE",
+      "numeroVache": "",
+      "travailVache": "6192",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.16,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "LOLITA",
+      "numeroVache": "",
+      "travailVache": "6325",
+      "selectedVaches": [
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        },
+        {
+          "nom": "TARTIFLETE",
+          "numero": "",
+          "travail": "6192"
+        },
+        {
+          "nom": "LOLITA",
+          "numero": "",
+          "travail": "6325"
+        }
+      ],
+      "annee": "2026",
+      "raison": "mouche",
+      "traitements": [
+        {
+          "id": 1785661110544.6443,
+          "medicament": "butox",
+          "posologie": "",
+          "quantite": "",
+          "voieAdmin": "Pour-on",
+          "dateDebut": "2026-06-29",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1796282495772.649,
+      "groupId": 1785661545428.443,
+      "updatedAt": "2026-12-03T07:21:35.772Z",
+      "date": "2026-06-29",
       "photoOrdonnance": ""
     },
     {
