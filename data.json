@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-15T07:15:39.467Z",
+  "savedAt": "2026-12-15T07:19:15.107Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -37179,6 +37179,96 @@
       ],
       "id": 1797318935746.751,
       "updatedAt": "2026-12-15T07:15:35.746Z",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "BOULETTE",
+      "numeroVache": "",
+      "travailVache": "3444",
+      "selectedVaches": [
+        {
+          "nom": "BOULETTE",
+          "numero": "",
+          "travail": "3444",
+          "naissance": "27/11/2026"
+        },
+        {
+          "nom": "BALISTO",
+          "numero": "",
+          "travail": "3446",
+          "naissance": "09/12/2026"
+        }
+      ],
+      "date": "2026-12-15",
+      "raison": "Arthrite ",
+      "traitements": [
+        {
+          "id": 1797319052381.7349,
+          "medicament": "Linco spectin",
+          "posologie": "5ml/j",
+          "quantite": "",
+          "voieAdmin": "Injectable IM",
+          "dateDebut": "2026-12-13",
+          "momentDebut": "matin",
+          "dateFin": "2026-12-17",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "David",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1797319151347.26,
+      "updatedAt": "2026-12-15T07:19:11.346Z",
+      "groupId": 1797319151346.4202,
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "BALISTO",
+      "numeroVache": "",
+      "travailVache": "3446",
+      "selectedVaches": [
+        {
+          "nom": "BOULETTE",
+          "numero": "",
+          "travail": "3444",
+          "naissance": "27/11/2026"
+        },
+        {
+          "nom": "BALISTO",
+          "numero": "",
+          "travail": "3446",
+          "naissance": "09/12/2026"
+        }
+      ],
+      "date": "2026-12-15",
+      "raison": "Arthrite ",
+      "traitements": [
+        {
+          "id": 1797319052381.7349,
+          "medicament": "Linco spectin",
+          "posologie": "5ml/j",
+          "quantite": "",
+          "voieAdmin": "Injectable IM",
+          "dateDebut": "2026-12-13",
+          "momentDebut": "matin",
+          "dateFin": "2026-12-17",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "David",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1797319151347.6733,
+      "updatedAt": "2026-12-15T07:19:11.346Z",
+      "groupId": 1797319151346.4202,
       "photoOrdonnance": ""
     }
   ]
