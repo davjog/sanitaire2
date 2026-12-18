@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-18T07:11:25.568Z",
+  "savedAt": "2026-12-18T07:12:11.427Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -37279,8 +37279,7 @@
         {
           "nom": "SIDONIE",
           "numero": "",
-          "travail": "3705",
-          "naissance": "30/11/2021"
+          "travail": "3705"
         }
       ],
       "date": "2026-12-17",
@@ -37338,12 +37337,13 @@
           "momentAttenteV": "matin",
           "numOrdonnance": "",
           "intervenant": "",
-          "photoOrdonnance": ""
+          "photoOrdonnance": "[photo]"
         }
       ],
       "id": 1797577882222.8784,
-      "updatedAt": "2026-12-18T07:11:22.222Z",
-      "photoOrdonnance": ""
+      "updatedAt": "2026-12-18T07:12:08.352Z",
+      "photoOrdonnance": "",
+      "deleted": false
     }
   ]
 }
