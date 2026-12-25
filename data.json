@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-22T06:00:46.887Z",
+  "savedAt": "2026-12-25T06:08:12.132Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -37381,6 +37381,44 @@
       ],
       "id": 1797919243820.9138,
       "updatedAt": "2026-12-22T06:00:43.820Z",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "OLGA",
+      "numeroVache": "",
+      "travailVache": "4776",
+      "selectedVaches": [
+        {
+          "nom": "OLGA",
+          "numero": "",
+          "travail": "4776",
+          "naissance": "15/01/2018"
+        }
+      ],
+      "date": "2026-12-25",
+      "raison": "Gonflement a l intersection de la cuisse ",
+      "traitements": [
+        {
+          "id": 1798178810655.1511,
+          "medicament": "Tolfine ",
+          "posologie": "1 inj",
+          "quantite": "27ml",
+          "voieAdmin": "Injectable IM",
+          "dateDebut": "2026-12-25",
+          "momentDebut": "matin",
+          "dateFin": "",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1798178888405.5608,
+      "updatedAt": "2026-12-25T06:08:08.405Z",
       "photoOrdonnance": ""
     }
   ]
