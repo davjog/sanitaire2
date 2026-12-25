@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "savedAt": "2026-12-25T06:08:12.132Z",
+  "savedAt": "2026-12-25T17:36:03.564Z",
   "records": [
     {
       "nomVache": "JALISCA",
@@ -37419,6 +37419,44 @@
       ],
       "id": 1798178888405.5608,
       "updatedAt": "2026-12-25T06:08:08.405Z",
+      "photoOrdonnance": ""
+    },
+    {
+      "nomVache": "BOULETTE",
+      "numeroVache": "",
+      "travailVache": "3444",
+      "selectedVaches": [
+        {
+          "nom": "BOULETTE",
+          "numero": "",
+          "travail": "3444",
+          "naissance": "27/11/2026"
+        }
+      ],
+      "date": "2026-12-25",
+      "raison": "Arthrite av d ",
+      "traitements": [
+        {
+          "id": 1798220083149.6782,
+          "medicament": "Linco spectin ",
+          "posologie": "",
+          "quantite": "6ml",
+          "voieAdmin": "",
+          "dateDebut": "2026-12-25",
+          "momentDebut": "soir",
+          "dateFin": "2026-12-31",
+          "momentFin": "matin",
+          "joursAttenteL": "",
+          "momentAttenteL": "matin",
+          "joursAttenteV": "",
+          "momentAttenteV": "matin",
+          "numOrdonnance": "",
+          "intervenant": "",
+          "photoOrdonnance": ""
+        }
+      ],
+      "id": 1798220159875.4275,
+      "updatedAt": "2026-12-25T17:35:59.875Z",
       "photoOrdonnance": ""
     }
   ]
